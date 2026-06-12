@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CR7 Automation -- AI Business Automation</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI*',sans-serif;background:#0a0a0f;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 5%;border-bottom:1px solid #ffffff15;position:sticky;top:0;background:#0a0a0fdd;backdrop-filter:blur(10px);z-index:100}
+.logo{font-size:1.4rem;font-weight:700;background:linear-gradient(135deg,#6366f1,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+nav a{color:#ccc;text-decoration:none;margin-left:2rem;font-size:.95rem;transition:.2s}
+nav a:hover{color:#fff}
+.hero{text-align:center;padding:6rem 5% 4rem;background:radial-gradient(ellipse at top,#1e1b4b 0%,#0a0a0f 70%)}
+.badge{display:inline-block;background:#6366f120;border:1px solid #6366f150;color:#a5b4fc;padding:.4rem 1rem;border-radius:99px;font-size:.85rem;margin-bottom:1.5rem}
+h1{font-size:clamp(2rem,5vw,3.8rem);font-weight:800;line-height:1.15;margin-bottom:1.2rem}
+h1 spa{background:linear-gradient(135deg,#6366f1,#a855f7,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{font-size:1.15rem;color:#9ca3af;max-width:600px;margin:0 auto 2.5rem;line-height:1.7}
+.cta-group{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;padding:.85rem 2rem;border-radius:8px;text-decoration:none;font-weight:600;font-size:1rem;transition:.2s}
+.btn-primary:hover{opacity:.9;transform:translateY(-2px)}
+.btn-secondary{border:1px solid #ffffff30;color:#fff;padding:.85rem 2rem;border-radius:8px;text-decoration:none;font-weight:600;font-size:1rem;transition:.2s}
+.btn-secondary:hover{border-color:#fff;color:#fff}
+.services{padding:5rem 5%;background:#0d0d14}
+.section-title{text-align:center;font-size:2rem;font-weight:700;margin-bottom:.75rem}
+.section-sub{text-align:center;color:#9ca3af;margin-bottom:3rem;font-size:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;max-width:1100px;margin:0 auto}
+.card{background:#13131f;border:1px solid #ffffff10;border-radius:12px;padding:1.75rem;transition:.3s}
+.card:hover{border-color:#6366f150;transform:translateY(-4px)}
+.card-icon{font-size:2rem;margin-bottom:1rem}
+.card h3{font-size:1.1rem;font-weight:600;margin-bottom:.6rem}
+.card p{color:#9ca3af;font-size:.9rem;line-height:1.6}
+.price-tag{display:inline-block;\nbackground:#6366f120;color:#a5b4fc;padding:.rem .8rem;border-radius:6px;font-size:.8rem;margin-top:.8rem;font-weight:600}
+.why{padding:5rem 5%;background:#0a0a0f}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem;max-width:900px;margin:0 auto 4rem;text-align:center}
+.stat-num{font-size:2.5rem;font-weight:800;background:linear-gradient(135deg,#6366f1,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stat-label{color:#9ca3af;font-size:.9rem;margin-top:.3rem}
+.cta-section{padding:5rem 5%;text-align:center;background:radial-gradient(ellipse at center,#1e1b4b 0%,#0a0a0f 70%)}
+.cta-section h2{font-size:2.2rem;font-weight:800;margin-bottom:1rem}
+.cta-section p{color:#9ca3af;margin-bottom:2zem;font-size:1rem}
+footer{padding:2rem 5%;border-top:1px solid #ffffff10;text-align:center;color:#4b5563;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">CR7 Automation</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="https://payhip.com/cr7automation">Products</a>
+    <a href="mailto:sasukecrcr@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="badge">⚡ AI-Powered Business Automation</div>
+  <h1>We Automate Your Business<br><span>So You Can Focus On Growth</span></h1>
+  <p class="subtitle">CR7 Automation helps small businesses save 20+ hours per week using AI automation. Email outreach, lead generation, content creation -- all on autopilot.</p>
+  <div class="cta-group">
+    <a href="mailto:sasukecrcr@gmail.com" class="btn-primary" id="get-started">Get Free Consultation</a>
+    <a href="https://payhip.com/cr7automation" class="btn-secondary">View* roducts</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2 class="section-title">What We Automate For You</h2>
+  <p class="section-sub">Everything your business needs, running 24/7 without you lifting a finger</p>
+  <div class="grid">
+    <div class="card"><div class="card-icon">📧</div><h3>Email Outreach Automation</h3><p >We set up automated cold email sequences that find leads, personalize messages, and follow up. All while you sleep.</p><span class="price-tag">From $29</span></div>
+    <div class="card"><div class="card-icon">🤁�/div><h3>AI Content Creation</h3><p >Automatic blog posts, social media content, and marketing copy generated by AI and posted on schedule.</p><span class="price-tag">From $19</span></div>
+    <div class="card"><div class="card-icon">📊</div><h3>Lead Generation System</h3><p >We build automated systems that find your ideal clients on LinkedIn and add them to your CRM.</p><span class="price-tag">From $49</span></div>
+    <div class="card"><div class="card-icon">💬</div><h3>Customer Support Bot</h3><p >AI chatbot that answers customer questions 24/7, books meetings, and handles FAQs automatically.</p><span class="price-tag">From $39</span></div>
+    <div class="card"><div class="card-icon">🔱</div><h3>Social Media Automation</h3><p >Auto-post content across Instagram, LinkedIn, Twitter and TikTok. Grow your audience on autopilot.</p><span class="price-tag">From $25</span></div>
+    <div class="card"><div class="card-icon">👄</div><h3>Full Business Workflow</h3><p >Complete automation of your entire business. Custom built for you.</s><span class="price-tag">From $99</span></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <h2 class="section-title" style="margin-bottom:3
+rem">Why CR7 Automation?</h2>
+  <div class="stats">
+    <div><div class="stat-num">20+</div><div class="stat-label">Hours saved per week</div></div>
+    <div><div class="stat-num">100%</div><div class="stat-label">AI powered</div></div>
+    <div><div class="stat-num">24/7</div><div class="stat-label">Runs automatically</div></div>
+    <div><div class="stat-num">$0</div><div class="stat-label">Setup fee</div></div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Ready to Automate Your Business?</h2>
+  <p>Get a free consultation and see exactly what we can automate for you</p>
+  <a href="mailto:sasukecrcr@gmail.com" class="btn-primary">Contact Us Free ‒</a>
+</section>
+
+<footer>
+  <p>© 2026 CR7 Automation · sasukecrcr@gmail.com · Built with AI 🤁�/p>
+</footer>
+</body>
+</html>
